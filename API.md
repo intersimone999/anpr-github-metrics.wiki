@@ -10,7 +10,7 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 <tr>
 <td>analytics/mean-first-response-time/{repository-name}</td>
 <td>GET</td>
-<td>The mean first response time</td>
+<td>The mean of first response time</td>
 </tr>
 
 <tr>
