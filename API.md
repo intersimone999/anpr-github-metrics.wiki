@@ -1,4 +1,6 @@
 The anpr-github-metrics system define RESTful API that provide services to analyze issues on GitHub. The APIs are described below.
+</br> </br>
+<h1>Main API</h1>
 
 <table>
 <tr>
@@ -65,4 +67,16 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 <td>Gets a map of issues and the associated time from latest comment</td>
 </tr>
 
+</table>
+
+</br></br>
+
+<h1> About Assignees Recommendation </h1>
+
+<table>
+<tr>
+<td>analytics/getRecommendation/{repository-name}</td>
+<td>POST</td>
+<td>Gets a list of user thought to be good candidates as assignees for the issue, in descend order of affinity with the issue</td>
+</tr>
 </table>
