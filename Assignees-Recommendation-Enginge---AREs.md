@@ -5,3 +5,7 @@ The AREs aims to provide recommendations for ticket assignees. Given an open tic
 
 <br></br>
 The algorithm we implemented want to be proof-of-concept 
+
+
+<h2>Future implementation </h2>
+We aim to improve the Recommender engine taking into account timespans of issues and user expertieses and interests while solving specific issues. We aim to identify key characteristics of users in order to have a better matching in assignments.  
