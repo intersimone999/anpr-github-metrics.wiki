@@ -144,31 +144,31 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 </tr>
 
 <tr>
-<td>analytics/number-of-commented-fixed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/number-of-commented-fixed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the number of commented fixed issues, i.e. issues with at least one comment, out of all fixed issues in the repository</td>
 </tr>
 
 <tr>
-<td>analytics/number-of-fixed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/number-of-fixed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the number of fixed issues in the repository</td>
 </tr>
 
 <tr>
-<td>analytics/number-of-labeled-fixed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/number-of-labeled-fixed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the number of labeled fixed issues, i.e. issues with at least one label, out of all fixed issues in the repository</td>
 </tr>
 
 <tr>
-<td>analytics/number-of-uncommented-fixed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/number-of-uncommented-fixed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>at least one
 <td>Returns the number of uncommented fixed issues, i.e. issues with no comment, out of all fixed issues in the repository</td>
 </tr>
 
 <tr>
-<td>analytics/number-of-unlabeled-fixed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/number-of-unlabeled-fixed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the number of unlabeled fixed issues, i.e. issues with no label, out of all fixed issues in the repository</td>
 </tr>
