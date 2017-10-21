@@ -70,31 +70,31 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 </tr>
 
 <tr>
-<td>analytics/number-of-commented-closed-issues/{login-name}/{repository-name} *</td>
-<td>GET</td>
-<td>Returns the number of commented closed issues, i.e. issues with at least one comment, out of all closed issues in the repository</td>
-</tr>
-
-<tr>
-<td>analytics/number-of-closed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/number-of-closed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the number of closed issues in the repository</td>
 </tr>
 
 <tr>
-<td>analytics/number-of-labeled-closed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/number-of-commented-closed-issues/{login-name}/{repository-name}<b></td>
+<td>GET</td>
+<td>Returns the number of commented closed issues, i.e. issues with at least one comment, out of all closed issues in the repository</td>
+</tr>
+
+<tr>
+<td><b>analytics/number-of-labeled-closed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the number of labeled closed issues, i.e. issues with at least one label, out of all closed issues in the repository</td>
 </tr>
 
 <tr>
-<td>analytics/number-of-uncommented-closed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/number-of-uncommented-closed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the number of uncommented closed issues, i.e. issues with no comment, out of all closed issues in the repository</td>
 </tr>
 
 <tr>
-<td>analytics/number-of-unlabeled-closed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/number-of-unlabeled-closed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the number of unlabeled closed issues, i.e. issues with no label, out of all closed issues in the repository</td>
 </tr>
