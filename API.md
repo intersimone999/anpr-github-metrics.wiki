@@ -27,7 +27,7 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 </tr>
 
 <tr>
-<td><b>analytics/times-from-last-commit/{login-name}/{repository-name}<b></td>
+<td><b>analytics/times-from-last-comment/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns a map of issues in the repository and the associated time from latest comment</td>
 </tr>
@@ -274,6 +274,8 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 <br></br>
 <br></br>
 <h1>Request body<h1>
+
+
 <h2> General Issues
 <table>
 <thead>
@@ -356,20 +358,28 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 &emsp;&emsp;},<br>
 &emsp;&emsp;<b>"response_time"</b>: <i>long</i>&emsp;//Unix time, in milliseconds<br>
 &emsp;},<br>
+&emsp;{...}<br>
 ]
-
 </td></tr>
 </tbody>
 </table>
 
 <table>
 <thead>
-<tr><th colspan="2">analytics/times-from-last-commit/{login-name}/{repository-name}</th></tr>
+<tr><th colspan="2">analytics/times-from-last-comment/{login-name}/{repository-name}</th></tr>
 </thead>
 <tbody>
 <tr><td><i>Parameters</i></td><td><b>login-name</b>: user's Github login name.<br>
 <b>repository-name</b>: a repository associated to the login-name.<br></td></tr>
-<tr><td><i>Return</i></td><td>json</td></tr>
+<tr><td><i>Return</i></td><td>json array<br>
+[<br>
+&emsp;{<br>
+&emsp;&emsp;<b>"issue"</b>: {<i>Issue</i>}<br>
+&emsp;&emsp;<b>"time_from_last_comment"</b>: <i>long</i>&emsp;//Unix time, in milliseconds<br>
+&emsp;},<br>
+&emsp;{...}<br>
+]
+</td></tr>
 </tbody>
 </table>
 
