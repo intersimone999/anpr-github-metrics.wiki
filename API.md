@@ -278,7 +278,7 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 <br></br>
 <br></br>
 
-# Request body
+# Request params and response body
 An <b><i>Issue</i></b> is a json object as follow:<br>
 <table bgcolor="Yellow">
 <tr>
@@ -568,7 +568,7 @@ An <b><i>Issue</i></b> is a json object as follow:<br>
 [<br>
 &emsp;{<br>
 &emsp;&emsp;<b>"issue"</b>: <i>Issue</i>,<br>
-&emsp;&emsp;<b>"closing_time"</b>: <i>long</i>&emsp;//Unix time, in milliseconds<br>
+&emsp;&emsp;<b>"fixing_time"</b>: <i>long</i>&emsp;//Unix time, in milliseconds<br>
 &emsp;}<br>
 ]
 </td></tr>
