@@ -15,7 +15,7 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 </tr>
 
 <tr>
-<td>analytics/average-time-from-last-comment/{login-name}/{repository-name} *</td>
+<td><b>analytics/average-time-from-last-comment/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the time passed from the last comment of an issue, in average</td>
 </tr>
@@ -52,7 +52,7 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 </tr>
 
 <tr>
-<td>analytics/commented-closed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/commented-closed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the closed issues in the repository that have at least one comment</td>
 </tr>
@@ -64,7 +64,7 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 </tr>
 
 <tr>
-<td>analytics/labeled-closed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/labeled-closed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the closed issues in the repository that have at least one label</td>
 </tr>
@@ -120,25 +120,25 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 </tr>
 
 <tr>
-<td>analytics/average-fixing-time/{login-name}/{repository-name} *</td>
+<td><b>analytics/average-fixing-time/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the time to fix an issue, in average</td>
 </tr>
 
 <tr>
-<td>analytics/commented-fixed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/commented-fixed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the fixed issues in the repository that have at least one comment</td>
 </tr>
 
 <tr>
-<td>analytics/fixing-time-distribution/{login-name}/{repository-name} *</td>
+<td><b>analytics/fixing-time-distribution/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the distribution of the intervals between a ticket creation and its fixing time</td>
 </tr>
 
 <tr>
-<td>analytics/labeled-fixed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/labeled-fixed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns the fixed issues in the repository that have at least one label</td>
 </tr>
@@ -180,7 +180,7 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 </tr>
 
 <tr>
-<td>analytics/unlabeled-fixed-issues/{login-name}/{repository-name} *</td>
+<td><b>analytics/unlabeled-fixed-issues/{login-name}/{repository-name}<b></td>
 <td>GET</td>
 <td>Returns all the fixed issues having no label out of all fixed issues in the repository</td>
 </tr>
