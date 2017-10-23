@@ -268,3 +268,110 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 <td>Gets a list of user thought to be good candidates as assignees for the issue, in descend order of affinity with the issue</td>
 </tr>
 </table>
+
+<br></br>
+<br></br>
+<br></br>
+<br></br>
+<h1>Request body<h1>
+<h2> General Issues
+<table>
+<thead>
+<tr><th colspan="2">analytics/average-first-response-time/{login-name}/{repository-name}</th></tr>
+</thead>
+<tbody>
+<tr><td><i>Parameters</i></td><td><b>login-name</b>: user's Github login name.<br>
+<b>repository-name</b>: a repository associated to the login-name.<br></td></tr>
+<tr><td><i>Return</i></td><td>int</td></tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr><th colspan="2">analytics/average-first-response-time/{login-name}/{repository-name}</th></tr>
+</thead>
+<tbody>
+<tr><td><i>Parameters</i></td><td><b>login-name</b>: user's Github login name.<br>
+<b>repository-name</b>: a repository associated to the login-name.<br></td></tr>
+<tr><td><i>Return</i></td><td>int</td></tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr><th colspan="2">analytics/average-time-from-last-comment/{login-name}/{repository-name}</th></tr>
+</thead>
+<tbody>
+<tr><td><i>Parameters</i></td><td><b>login-name</b>: user's Github login name.<br>
+<b>repository-name</b>: a repository associated to the login-name.<br></td></tr>
+<tr><td><i>Return</i></td><td>int</td></tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr><th colspan="2" align="left">analytics/first-response-time-distribution/{login-name}/{repository-name}</th></tr>
+</thead>
+<tbody>
+<tr><td><i>Parameters</i></td><td><b>login-name</b>: user's Github login name.<br>
+<b>repository-name</b>: a repository associated to the login-name.<br></td></tr>
+<tr><td><i>Return</i></td><td>json array
+<br>
+[<br>
+&emsp;{<br>
+&emsp;&emsp;<b>"issue"</b>: {<br>
+&emsp;&emsp;&emsp;&emsp;"number": <i>int</i>&emsp;// The number of the issue in the repository<br>
+&emsp;&emsp;&emsp;&emsp;"title": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;"body": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;"created_at": <i>long</i>&emsp;//Unix time, in milliseconds<br>
+&emsp;&emsp;&emsp;&emsp;"closing_at": <i>long</i>&emsp;//Unix time, in milliseconds. <b>Note:</b> may be undefined.<br>
+&emsp;&emsp;&emsp;&emsp;"closed": <i>boolean</i><br>
+&emsp;&emsp;&emsp;&emsp;"fixed": <i>boolean</i><br>
+&emsp;&emsp;&emsp;&emsp;"duplicated": <i>boolean</i><br>
+&emsp;&emsp;&emsp;&emsp;"invalid": <i>boolean</i><br>
+&emsp;&emsp;&emsp;&emsp;"locked": <i>boolean</i><br>
+&emsp;&emsp;&emsp;&emsp;"author": {<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;"login": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;"url": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;}<br>
+&emsp;&emsp;&emsp;&emsp;"respository": {<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;"name": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;"url": <i>String</i>&emsp;//<b>Note:</b> Can be undefined.<br>
+&emsp;&emsp;&emsp;&emsp;}<br>
+&emsp;&emsp;&emsp;&emsp;"comments": [<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"author": {<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"login": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"url": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;}<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"body": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"creted_at": <i>long</i>&emsp;//Unix time, in milliseconds<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"updated_at": <i>long</i>&emsp;//Unix time, in milliseconds. <b>Note:</b> may be undefined<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"issue_number": <i>int</i><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"url": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;{...}<br>
+&emsp;&emsp;&emsp;&emsp;]<br>
+&emsp;&emsp;&emsp;&emsp;"labels": [<i>String, ..., String</i>]<br>
+&emsp;&emsp;},<br>
+&emsp;&emsp;<b>"response_time"</b>: <i>long</i>&emsp;//Unix time, in milliseconds<br>
+&emsp;},<br>
+]
+
+</td></tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr><th colspan="2">analytics/times-from-last-commit/{login-name}/{repository-name}</th></tr>
+</thead>
+<tbody>
+<tr><td><i>Parameters</i></td><td><b>login-name</b>: user's Github login name.<br>
+<b>repository-name</b>: a repository associated to the login-name.<br></td></tr>
+<tr><td><i>Return</i></td><td>json</td></tr>
+</tbody>
+</table>
+
+
+<h2> Closed Issues </h2>
