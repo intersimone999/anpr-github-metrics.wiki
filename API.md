@@ -268,9 +268,9 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 
 <table>
 <tr>
-<td>analytics/getRecommendation/{login-name}/{repository-name}</td>
+<td>recommentations/get-users-for-issue/{login-name}/{repository-name}/{issue-number}</td>
 <td>POST</td>
-<td>Gets a list of user thought to be good candidates as assignees for the issue, in descend order of affinity with the issue</td>
+<td>Gets a list of recommended users for the given issue</td>
 </tr>
 </table>
 
@@ -321,6 +321,23 @@ An <b><i>Issue</i></b> is a json object as follow:<br>
 </td>
 </tr>
 </table>
+
+<br></br>
+An <b><i>AssigneesRecommendation</i></b> is a json object as follow:<br>
+<table bgcolor="Yellow">
+<tr>
+<td>
+{<br>
+&emsp;&emsp;<b>"user"</b>: {<br>
+&emsp;&emsp;&emsp;&emsp;"login": <i>String</i><br>
+&emsp;&emsp;&emsp;&emsp;"url": <i>String</i><br>
+&emsp;&emsp;}<br>
+&emsp;&emsp;<b>"rank"</b>: <i>int</i> &emsp;&emsp;// The recommendation score. The higher, the better.<br>
+}
+</td>
+</tr>
+</table>
+
 
 <br></br>
 <br></br>
@@ -769,6 +786,23 @@ An <b><i>Issue</i></b> is a json object as follow:<br>
 <tr><td><i>Parameters</i></td><td><b>login-name</b>: user's Github login name.<br>
 <b>repository-name</b>: a repository associated to the login-name.<br></td></tr>
 <tr><td><i>Return</i></td><td>[ <i>Issue</i> ]
+</td></tr>
+</tbody>
+</table>
+
+<br></br>
+<br></br>
+<h2> Recommendations</h2>
+
+<table>
+<thead>
+<tr><th colspan="2" align="left">recommendations/get-users-for-issue/{login-name}/{repository-name}/{issue-number}</th></tr>
+</thead>
+<tbody>
+<tr><td><i>Parameters</i></td><td><b>login-name</b>: user's Github login name.<br>
+<b>repository-name</b>: a repository associated to the login-name.<br>
+<b>issue-number</b>: the number of an open issue for which an assignees recommendation is needed.<br></td></tr>
+<tr><td><i>Return</i></td><td>[ <i>AssigneesRecommendation</i> ]
 </td></tr>
 </tbody>
 </table>
