@@ -268,7 +268,7 @@ The anpr-github-metrics system define RESTful API that provide services to analy
 
 <table>
 <tr>
-<td>recommentations/get-users-for-issue/{login-name}/{repository-name}/{issue-number}</td>
+<td><b>recommentations/get-users-for-issue/{login-name}/{repository-name}/{issue-number}</b></td>
 <td>POST</td>
 <td>Gets a list of recommended users for the given issue</td>
 </tr>
